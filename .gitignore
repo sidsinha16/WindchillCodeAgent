@@ -1,0 +1,42 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs/editors
+.vscode/
+.idea/
+*.iml
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.env
+.venv/
+indexer-python/.venv/
+.pytest_cache/
+indexer-python/.pytest_cache/
+
+# Java
+indexer-java/target/
+*.class
+
+# Node/JS
+node_modules/
+
+# Build artifacts / logs
+*.log
+*.tmp
+*.temp
+backups/
+
+# Large/generated assets (kept out of GitHub; use LFS if needed)
+windchill_api_index.jsonl
+kg_out/
+api/
+lib/
+
+# Other
+*.swp
+*.swo
