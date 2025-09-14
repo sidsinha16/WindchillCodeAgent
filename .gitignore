@@ -32,7 +32,13 @@ node_modules/
 backups/
 
 # Large/generated assets (kept out of GitHub; use LFS if needed)
+*.zip
+*.tar.gz
+*.7z
+
+# Large data files
 windchill_api_index.jsonl
+windchill_analysis_with_api_docs.xlsx
 kg_out/
 api/
 lib/
